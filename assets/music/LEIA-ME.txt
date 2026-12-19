@@ -1,0 +1,3 @@
+Arquivos desta pasta (nomes exatos que o site procura):
+bloom.mp3 · until-i-found-you.mp3 · apocalypse.mp3
+Para trocar ou adicionar músicas, edite a lista TRACKS no main.js.
